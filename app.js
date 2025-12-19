@@ -2,7 +2,7 @@ let userInput = document.getElementById("userSearch");
 let getData = document.getElementById("showUi");
 
 let searchNews = async () => {
-    let api_URL = `https://newsapi.org/v2/everything?q=${userInput.value}&from=2025-11-18&sortBy=publishedAt&apiKey=93a8e8b5b38943d9bb19e0f1d8c3a1ab`;
+   let api_URL = `https://gnews.io/api/v4/search?q=${userInput.value}&lang=en&apikey=079d6c84c9e1d669ae948a548425086b`;
   try {
     if (userInput.value === "") {
       alert("Please Enter Something News to Search")
@@ -32,7 +32,7 @@ let getNews = (data) => {
   <div class="card mb-3 shadow-sm" style="max-width:700px;">
     <div class="row g-0">
       <div class="col-md-4">
-        <img src="${e.urlToImage || "https://via.placeholder.com/300"}"
+        <img src="${e.image || "https://via.placeholder.com/300"}"
             loading="lazy"
              class="img-fluid rounded-start h-100"
              style="object-fit:cover;padding:10px;"
